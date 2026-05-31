@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Abstract portrait of Dr. Maya Okafor">
+  <rect width="640" height="640" fill="#0d1721"/>
+  <path d="M112 526c46-104 118-156 216-156s168 52 210 156" fill="#1f6f78"/>
+  <circle cx="322" cy="246" r="132" fill="#c89654"/>
+  <path d="M190 238c30-104 106-148 207-120 62 17 94 61 111 118-85-24-169-26-318 2Z" fill="#151015"/>
+  <path d="M200 490c38-78 82-118 132-118 58 0 102 40 132 118" fill="#f4eee3" opacity=".88"/>
+  <circle cx="262" cy="250" r="13" fill="#171717"/>
+  <circle cx="378" cy="250" r="13" fill="#171717"/>
+  <path d="M282 318c30 24 70 24 102 0" fill="none" stroke="#171717" stroke-linecap="round" stroke-width="12"/>
+</svg>

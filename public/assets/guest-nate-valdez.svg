@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Abstract portrait of Nate Valdez">
+  <rect width="640" height="640" fill="#0e1615"/>
+  <path d="M96 524c52-100 128-150 228-150 98 0 170 50 216 150" fill="#1c6a5c"/>
+  <circle cx="320" cy="250" r="126" fill="#b77a56"/>
+  <path d="M204 214c38-88 122-124 214-90 52 19 84 62 96 130-92-14-180-28-310-40Z" fill="#221611"/>
+  <path d="M242 286c54 28 108 28 162 0" fill="none" stroke="#332019" stroke-linecap="round" stroke-width="16"/>
+  <circle cx="266" cy="252" r="12" fill="#111"/>
+  <circle cx="374" cy="252" r="12" fill="#111"/>
+</svg>

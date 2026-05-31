@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Abstract portrait of Amara Cole">
+  <rect width="640" height="640" fill="#101821"/>
+  <path d="M102 526c44-96 118-144 222-144 100 0 174 48 218 144" fill="#7f3d55"/>
+  <circle cx="322" cy="252" r="128" fill="#9f654f"/>
+  <path d="M196 274c2-116 58-174 168-174 86 0 144 54 158 162-45-18-83-44-114-78-42 48-112 76-212 90Z" fill="#111112"/>
+  <circle cx="268" cy="262" r="12" fill="#161616"/>
+  <circle cx="376" cy="262" r="12" fill="#161616"/>
+  <path d="M286 328c26 18 58 18 84 0" fill="none" stroke="#161616" stroke-linecap="round" stroke-width="12"/>
+</svg>
