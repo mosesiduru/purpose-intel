@@ -4,21 +4,20 @@ import { filterEpisodes, relatedEpisodes } from "@/lib/search";
 import { formatTimestamp, parseTimestamp } from "@/lib/format";
 
 describe("episode discovery", () => {
-  it("searches transcript text and guest metadata", () => {
-    const result = filterEpisodes(episodes, { query: "repair" });
-    expect(result.some((episode) => episode.slug === "the-repair-conversation")).toBe(true);
+  it("searches title, tags, and guest metadata", () => {
+    const result = filterEpisodes(episodes, { query: "obedience" });
+    expect(result.some((episode) => episode.slug === "obedience-accelerates-destiny")).toBe(true);
   });
 
-  it("filters by topic and duration", () => {
-    const result = filterEpisodes(episodes, { topic: "systems", duration: "long" });
-    expect(result.every((episode) => episode.topicIds.includes("systems"))).toBe(true);
-    expect(result.every((episode) => episode.duration > 3200)).toBe(true);
+  it("filters by topic and does not treat TBD durations as matches", () => {
+    const result = filterEpisodes(episodes, { topic: "purpose", duration: "long" });
+    expect(result).toHaveLength(0);
   });
 
   it("finds related episodes without returning the source episode", () => {
     const source = episodes[0];
     const related = relatedEpisodes(source, episodes);
-    expect(related).toHaveLength(3);
+    expect(related).toHaveLength(2);
     expect(related.some((episode) => episode.id === source.id)).toBe(false);
   });
 });

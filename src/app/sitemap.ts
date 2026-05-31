@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const episodeRoutes = episodes.map((episode) => ({
     url: absoluteUrl(`/episodes/${episode.slug}`),
-    lastModified: new Date(episode.publishedAt),
+    lastModified: episode.publishedAt ? new Date(episode.publishedAt) : new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.9,
   }));

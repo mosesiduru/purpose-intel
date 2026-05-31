@@ -7,7 +7,7 @@ import { PlaylistCard } from "@/components/episodes/playlist-card";
 import { NewsletterForm } from "@/components/forms/newsletter-form";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import { episodes, playlists, siteConfig, testimonials, topics } from "@/content/site";
+import { aboutContent, episodes, launchPost, playlists, siteConfig, topics } from "@/content/site";
 import { cn } from "@/lib/utils";
 
 export default function Home() {
@@ -39,7 +39,7 @@ export default function Home() {
         <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-background to-transparent" />
         <div className="relative mx-auto flex min-h-[84svh] max-w-7xl items-center px-4 pb-20 pt-24 sm:px-6 lg:px-8">
           <div className="max-w-3xl text-white">
-            <Badge className="border-white/20 bg-white/10 text-white">Premium podcast</Badge>
+            <Badge className="border-white/20 bg-white/10 text-white">Faith-rooted media</Badge>
             <h1 className="mt-6 text-5xl font-semibold leading-[1.02] sm:text-7xl">{siteConfig.name}</h1>
             <p className="mt-5 text-xl leading-8 text-white/82 sm:text-2xl">{siteConfig.tagline}</p>
             <p className="mt-3 text-sm font-medium text-white/70">{siteConfig.byline}</p>
@@ -47,13 +47,16 @@ export default function Home() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link className={cn(buttonVariants({ size: "lg" }), "h-11")} href="/episodes">
                 <Play className="size-4" />
-                Start listening
+                Explore episodes
               </Link>
               <Link
-                className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 border-white/30 bg-white/5 text-white hover:bg-white/12")}
+                className={cn(
+                  buttonVariants({ variant: "outline", size: "lg" }),
+                  "h-11 border-white/30 bg-white/5 text-white hover:bg-white/12",
+                )}
                 href="/membership"
               >
-                Explore membership
+                Join waitlist
               </Link>
             </div>
           </div>
@@ -66,8 +69,8 @@ export default function Home() {
         <div>
           <div className="flex items-end justify-between gap-4">
             <div>
-              <p className="eyebrow">Latest</p>
-              <h2 className="mt-3 text-3xl font-semibold">Recent intelligence</h2>
+              <p className="eyebrow">Launching soon</p>
+              <h2 className="mt-3 text-3xl font-semibold">Opening episodes</h2>
             </div>
             <Link className="inline-flex items-center gap-2 text-sm font-medium hover:underline" href="/episodes">
               All episodes
@@ -82,7 +85,7 @@ export default function Home() {
         </div>
 
         <aside className="glass-panel rounded-lg p-5">
-          <p className="eyebrow">Popular</p>
+          <p className="eyebrow">Start here</p>
           <div className="mt-5 space-y-4">
             {popular.map((episode, index) => (
               <Link key={episode.id} href={`/episodes/${episode.slug}`} className="flex gap-4 rounded-md p-2 hover:bg-muted">
@@ -101,7 +104,7 @@ export default function Home() {
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="eyebrow">Topics</p>
-            <h2 className="mt-3 text-3xl font-semibold">Browse by life domain</h2>
+            <h2 className="mt-3 text-3xl font-semibold">Browse by purpose domain</h2>
           </div>
           <Link href="/topics" className="inline-flex items-center gap-2 text-sm font-medium hover:underline">
             View playlists
@@ -129,18 +132,21 @@ export default function Home() {
 
       <section className="section-shell grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
-          <p className="eyebrow">Members say</p>
-          <h2 className="mt-3 text-3xl font-semibold">Practical enough to repeat</h2>
+          <p className="eyebrow">Mission</p>
+          <h2 className="mt-3 text-3xl font-semibold">Clear thinking for God-given purpose</h2>
+          <p className="mt-4 text-sm leading-6 text-muted-foreground">{aboutContent.mission}</p>
         </div>
         <div className="grid gap-4">
-          {testimonials.map((testimonial) => (
-            <figure key={testimonial.name} className="glass-panel rounded-lg p-5">
-              <blockquote className="text-lg leading-8">“{testimonial.quote}”</blockquote>
-              <figcaption className="mt-4 text-sm text-muted-foreground">
-                {testimonial.name} / {testimonial.role}
-              </figcaption>
-            </figure>
-          ))}
+          <article className="glass-panel rounded-lg p-5">
+            <h3 className="text-xl font-semibold">Vision</h3>
+            <p className="mt-3 text-sm leading-6 text-muted-foreground">{aboutContent.vision}</p>
+          </article>
+          <article className="glass-panel rounded-lg p-5">
+            <h3 className="text-xl font-semibold">{launchPost.title}</h3>
+            <p className="mt-3 whitespace-pre-line text-lg font-semibold leading-8">{launchPost.text}</p>
+            <p className="mt-4 text-sm leading-6 text-muted-foreground">{launchPost.caption}</p>
+            <p className="mt-4 text-sm font-medium">{launchPost.reflection}</p>
+          </article>
         </div>
       </section>
 
@@ -151,23 +157,21 @@ export default function Home() {
               <Sparkles className="mr-1 size-3.5" />
               Membership
             </Badge>
-            <h2 className="mt-4 text-3xl font-semibold">Go deeper with companion notes and salons</h2>
+            <h2 className="mt-4 text-3xl font-semibold">Join the Purpose Intel waitlist</h2>
             <p className="mt-3 text-sm leading-6 text-muted-foreground">
-              Premium members receive extended notes, quarterly live sessions, and practical worksheets for each deep dive.
+              Membership is in waitlist mode while Purpose Intel prepares future resources, reflections, frameworks, and deeper material.
             </p>
             <Link href="/membership" className="mt-5 inline-flex items-center gap-2 text-sm font-medium hover:underline">
-              See tiers
+              Join waitlist
               <ArrowRight className="size-4" />
             </Link>
           </div>
           <div className="glass-panel rounded-lg p-5">
             <div className="flex items-center gap-3">
               <Mail className="size-5" />
-              <h3 className="text-xl font-semibold">Monthly field note</h3>
+              <h3 className="text-xl font-semibold">{siteConfig.newsletter.name}</h3>
             </div>
-            <p className="mt-3 text-sm leading-6 text-muted-foreground">
-              One thoughtful essay, one practice, and the best episode thread to revisit.
-            </p>
+            <p className="mt-3 text-sm leading-6 text-muted-foreground">{siteConfig.newsletter.cta}</p>
             <div className="mt-5">
               <NewsletterForm compact />
             </div>

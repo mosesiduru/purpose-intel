@@ -32,6 +32,15 @@ export function GuestCard({ guest }: { guest: Guest }) {
           ))}
         </div>
       </div>
+      {guest.links.length > 0 ? (
+        <div className="mt-5 flex flex-wrap gap-2">
+          {guest.links.map((link) => (
+            <a key={link.title} href={link.url} className="rounded-full bg-muted px-2.5 py-1 text-xs text-muted-foreground hover:text-foreground">
+              {link.title}
+            </a>
+          ))}
+        </div>
+      ) : null}
     </article>
   );
 }

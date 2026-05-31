@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/components/providers/toast-provider";
+import { siteConfig } from "@/content/site";
 import { newsletterSchema } from "@/lib/forms";
 
 type NewsletterFormProps = {
@@ -84,7 +85,7 @@ export function NewsletterForm({ compact = false }: NewsletterFormProps) {
         {loading ? "Joining..." : "Join"}
       </Button>
       {error ? <p className="text-sm text-destructive sm:col-span-2">{error}</p> : null}
-      {success ? <p className="text-sm text-emerald-600 dark:text-emerald-300 sm:col-span-2">Welcome to the field note.</p> : null}
+      {success ? <p className="text-sm text-emerald-600 dark:text-emerald-300 sm:col-span-2">{siteConfig.newsletter.success}</p> : null}
     </form>
   );
 }

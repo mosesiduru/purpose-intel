@@ -40,9 +40,10 @@ export function filterEpisodes(episodes: Episode[], filters: EpisodeFilters) {
     const queryMatch = !query || includes(episodeSearchText(episode), query);
     const durationMatch =
       !filters.duration ||
-      (filters.duration === "short" && episode.duration < 2700) ||
-      (filters.duration === "medium" && episode.duration >= 2700 && episode.duration <= 3200) ||
-      (filters.duration === "long" && episode.duration > 3200);
+      (episode.duration !== null &&
+        ((filters.duration === "short" && episode.duration < 2700) ||
+          (filters.duration === "medium" && episode.duration >= 2700 && episode.duration <= 3200) ||
+          (filters.duration === "long" && episode.duration > 3200)));
     const popularityMatch =
       !filters.popularity ||
       (filters.popularity === "popular" && episode.popularity >= 85) ||
@@ -53,15 +54,19 @@ export function filterEpisodes(episodes: Episode[], filters: EpisodeFilters) {
 
   return filtered.sort((a, b) => {
     if (filters.date === "oldest") {
-      return new Date(a.publishedAt).getTime() - new Date(b.publishedAt).getTime();
+      return dateValue(a.publishedAt) - dateValue(b.publishedAt);
     }
 
     if (filters.popularity === "popular") {
       return b.popularity - a.popularity;
     }
 
-    return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    return dateValue(b.publishedAt) - dateValue(a.publishedAt);
   });
+}
+
+function dateValue(value: string | null) {
+  return value ? new Date(value).getTime() : 0;
 }
 
 export function relatedEpisodes(episode: Episode, episodes: Episode[], limit = 3) {

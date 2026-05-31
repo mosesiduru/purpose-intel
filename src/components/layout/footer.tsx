@@ -23,6 +23,10 @@ const columns = [
     title: "Listen",
     links: siteConfig.platforms.map((platform) => ({ href: platform.href, label: platform.name })),
   },
+  {
+    title: "Social",
+    links: siteConfig.socialLinks.map((link) => ({ href: link.href, label: link.name })),
+  },
 ];
 
 export function Footer() {
@@ -57,7 +61,7 @@ export function Footer() {
           </p>
         </div>
 
-        <div className="grid gap-8 sm:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-4">
           {columns.map((column) => (
             <div key={column.title}>
               <h2 className="text-sm font-semibold">{column.title}</h2>

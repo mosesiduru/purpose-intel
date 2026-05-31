@@ -17,19 +17,26 @@ export function EpisodeActions({ episode, queue }: { episode: Episode; queue: Ep
   const saved = useLocalStorageSet("purpose-intel-saved");
   const listenLater = useLocalStorageSet("purpose-intel-listen-later");
   const { notify } = useToast();
+  const hasAudio = Boolean(episode.audioUrl);
 
   useEffect(() => {
-    if (requestedTime > 0) {
+    if (requestedTime > 0 && hasAudio) {
       playEpisode(episode, queue, requestedTime);
     }
-  }, [episode, playEpisode, queue, requestedTime]);
+  }, [episode, hasAudio, playEpisode, queue, requestedTime]);
 
   return (
     <div className="flex flex-wrap gap-2">
-      <Button onClick={() => playEpisode(episode, queue, requestedTime > 0 ? requestedTime : undefined)}>
-        <Play className="size-4" />
-        Play episode
-      </Button>
+      {hasAudio ? (
+        <Button onClick={() => playEpisode(episode, queue, requestedTime > 0 ? requestedTime : undefined)}>
+          <Play className="size-4" />
+          Play episode
+        </Button>
+      ) : (
+        <Button disabled variant="outline">
+          Launching soon
+        </Button>
+      )}
       <Button
         variant="outline"
         onClick={() => {

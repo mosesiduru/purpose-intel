@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { membershipTiers } from "@/content/site";
+import { membershipTiers, siteConfig } from "@/content/site";
 
 const checkoutSchema = z.object({
   tier: z.string().min(1),
@@ -20,12 +20,8 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "Unknown membership tier." }, { status: 404 });
   }
 
-  const hasStripeConfig = Boolean(process.env.STRIPE_SECRET_KEY && process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY);
-
   return NextResponse.json({
-    checkoutUrl: hasStripeConfig ? "/api/checkout/stripe-session-placeholder" : null,
-    message: hasStripeConfig
-      ? `Stripe environment variables are present for the ${tier.name} tier. Replace this stub with a real Checkout Session.`
-      : `Checkout for ${tier.name} is mocked. Add Stripe keys and a price ID to enable billing.`,
+    checkoutUrl: null,
+    message: `${tier.name} is in waitlist mode. ${siteConfig.membership.cta}.`,
   });
 }

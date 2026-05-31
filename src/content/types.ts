@@ -1,4 +1,4 @@
-export type EpisodeBadge = "Recommended Next" | "Beginner-Friendly" | "Deep Dive";
+export type EpisodeBadge = "Recommended Next" | "Beginner-Friendly" | "Deep Dive" | "Coming Soon";
 
 export type TranscriptEntry = {
   id: string;
@@ -15,8 +15,8 @@ export type Chapter = {
 
 export type ResourceLink = {
   title: string;
-  url: string;
-  type: "article" | "book" | "tool" | "research" | "worksheet";
+  url?: string;
+  type: "article" | "book" | "tool" | "research" | "worksheet" | "scripture" | "social";
 };
 
 export type Guest = {
@@ -44,7 +44,7 @@ export type Episode = {
   slug: string;
   description: string;
   summary: string;
-  audioUrl: string;
+  audioUrl: string | null;
   coverImage: string;
   guestId: string;
   topicIds: string[];
@@ -52,11 +52,12 @@ export type Episode = {
   transcript: TranscriptEntry[];
   chapters: Chapter[];
   resources: ResourceLink[];
-  publishedAt: string;
-  duration: number;
+  publishedAt: string | null;
+  duration: number | null;
   season: number;
   episodeNumber: number;
   popularity: number;
+  status: "draft" | "coming-soon" | "published";
   badges: EpisodeBadge[];
 };
 
@@ -86,11 +87,19 @@ export type MembershipTier = {
   cta: string;
 };
 
+export type SocialPost = {
+  title: string;
+  text: string;
+  caption: string;
+  reflection: string;
+  hashtags: string[];
+};
+
 export type EpisodeDraft = {
   title: string;
   slug: string;
   description: string;
-  audioUrl: string;
+  audioUrl: string | null;
   coverImage: string;
   guestId: string;
   transcript: TranscriptEntry[];

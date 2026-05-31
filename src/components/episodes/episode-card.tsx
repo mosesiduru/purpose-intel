@@ -24,6 +24,7 @@ const badgeTones = {
   "Recommended Next": "cyan",
   "Beginner-Friendly": "emerald",
   "Deep Dive": "amber",
+  "Coming Soon": "rose",
 } as const;
 
 export function EpisodeCard({ episode, queue, priority = false, compact = false }: EpisodeCardProps) {
@@ -32,6 +33,7 @@ export function EpisodeCard({ episode, queue, priority = false, compact = false 
   const saved = useLocalStorageSet("purpose-intel-saved");
   const listenLater = useLocalStorageSet("purpose-intel-listen-later");
   const { notify } = useToast();
+  const hasAudio = Boolean(episode.audioUrl);
 
   function toggleSaved() {
     saved.toggle(episode.slug);
@@ -78,9 +80,9 @@ export function EpisodeCard({ episode, queue, priority = false, compact = false 
           <span>{guest?.name}</span>
           <span className="inline-flex items-center gap-1">
             <Clock className="size-3.5" />
-            {formatDuration(episode.duration)}
+            {episode.duration === null ? "TBD" : formatDuration(episode.duration)}
           </span>
-          <span>{formatDate(episode.publishedAt)}</span>
+          <span>{episode.publishedAt === null ? "Launching soon" : formatDate(episode.publishedAt)}</span>
         </div>
 
         {!compact ? (
@@ -101,10 +103,16 @@ export function EpisodeCard({ episode, queue, priority = false, compact = false 
         ) : null}
 
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-5">
-          <Button onClick={() => playEpisode(episode, queue)}>
-            <Play className="size-4" />
-            Play
-          </Button>
+          {hasAudio ? (
+            <Button onClick={() => playEpisode(episode, queue)}>
+              <Play className="size-4" />
+              Play
+            </Button>
+          ) : (
+            <Button disabled variant="outline">
+              Coming soon
+            </Button>
+          )}
           <Button aria-label="Save episode" variant="outline" size="icon" onClick={toggleSaved}>
             <Bookmark className={cn("size-4", saved.valueSet.has(episode.slug) && "fill-current")} />
           </Button>

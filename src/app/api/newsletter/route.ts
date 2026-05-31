@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { siteConfig } from "@/content/site";
 import { newsletterSchema } from "@/lib/forms";
 
 export async function POST(request: Request) {
@@ -10,6 +11,6 @@ export async function POST(request: Request) {
   }
 
   return NextResponse.json({
-    message: `Subscribed ${parsed.data.email}. This mock route is ready to connect to an email provider.`,
+    message: siteConfig.newsletter.success,
   });
 }

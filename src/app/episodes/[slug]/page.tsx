@@ -60,12 +60,14 @@ export default async function EpisodePage({ params }: PageProps) {
     name: episode.title,
     description: episode.description,
     url,
-    datePublished: episode.publishedAt,
-    duration: `PT${episode.duration}S`,
-    associatedMedia: {
-      "@type": "MediaObject",
-      contentUrl: episode.audioUrl,
-    },
+    datePublished: episode.publishedAt ?? undefined,
+    duration: episode.duration === null ? undefined : `PT${episode.duration}S`,
+    associatedMedia: episode.audioUrl
+      ? {
+          "@type": "MediaObject",
+          contentUrl: episode.audioUrl,
+        }
+      : undefined,
     partOfSeries: {
       "@type": "PodcastSeries",
       name: siteConfig.name,
@@ -89,8 +91,8 @@ export default async function EpisodePage({ params }: PageProps) {
           <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-tight sm:text-6xl">{episode.title}</h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-muted-foreground">{episode.description}</p>
           <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted-foreground">
-            <span>{formatDate(episode.publishedAt)}</span>
-            <span>{formatDuration(episode.duration)}</span>
+            <span>{episode.publishedAt === null ? "Launching soon" : formatDate(episode.publishedAt)}</span>
+            <span>{episode.duration === null ? "Duration TBD" : formatDuration(episode.duration)}</span>
             <span>Season {episode.season} / Episode {episode.episodeNumber}</span>
           </div>
           <div className="mt-7">
@@ -129,10 +131,20 @@ export default async function EpisodePage({ params }: PageProps) {
             <h2 className="text-xl font-semibold">Resources</h2>
             <div className="mt-4 space-y-3">
               {episode.resources.map((resource) => (
-                <a key={resource.url} className="flex items-center justify-between gap-3 rounded-md bg-muted p-3 text-sm hover:bg-muted/70" href={resource.url}>
-                  <span>{resource.title}</span>
-                  <ExternalLink className="size-4" />
-                </a>
+                resource.url ? (
+                  <a
+                    key={resource.title}
+                    className="flex items-center justify-between gap-3 rounded-md bg-muted p-3 text-sm hover:bg-muted/70"
+                    href={resource.url}
+                  >
+                    <span>{resource.title}</span>
+                    <ExternalLink className="size-4" />
+                  </a>
+                ) : (
+                  <div key={resource.title} className="rounded-md bg-muted p-3 text-sm">
+                    {resource.title}
+                  </div>
+                )
               ))}
             </div>
           </div>

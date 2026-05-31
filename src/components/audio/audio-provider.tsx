@@ -74,6 +74,10 @@ export function AudioProvider({ children }: { children: ReactNode }) {
 
   const playEpisode = useCallback(
     (episode: Episode, nextQueue?: Episode[], startAt?: number) => {
+      if (!episode.audioUrl) {
+        return;
+      }
+
       const progress = readJson<ProgressMap>(progressKey, {});
       pendingStartRef.current = startAt ?? progress[episode.slug] ?? 0;
       setQueue(nextQueue?.length ? nextQueue : [episode]);
@@ -139,6 +143,10 @@ export function AudioProvider({ children }: { children: ReactNode }) {
       return;
     }
 
+    if (!currentEpisode.audioUrl) {
+      return;
+    }
+
     audio.src = currentEpisode.audioUrl;
     audio.volume = volume;
     audio.playbackRate = speed;
@@ -148,7 +156,7 @@ export function AudioProvider({ children }: { children: ReactNode }) {
       const startAt = pendingStartRef.current ?? 0;
       audio.currentTime = startAt;
       setCurrentTime(startAt);
-      setDuration(Number.isFinite(audio.duration) ? audio.duration : currentEpisode.duration);
+      setDuration(Number.isFinite(audio.duration) ? audio.duration : (currentEpisode.duration ?? 0));
       pendingStartRef.current = null;
       if (isPlaying) {
         audio.play().then(() => setIsPlaying(true)).catch(() => setIsPlaying(false));

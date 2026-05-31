@@ -8,6 +8,7 @@ import { formatTimestamp } from "@/lib/format";
 
 export function ChapterList({ episode, queue }: { episode: Episode; queue: Episode[] }) {
   const { playEpisode } = useAudio();
+  const hasAudio = Boolean(episode.audioUrl);
 
   return (
     <div className="mt-4 space-y-2">
@@ -15,6 +16,7 @@ export function ChapterList({ episode, queue }: { episode: Episode; queue: Episo
         <Button
           key={chapter.start}
           className="w-full justify-start"
+          disabled={!hasAudio}
           variant="outline"
           size="sm"
           onClick={() => playEpisode(episode, queue, chapter.start)}

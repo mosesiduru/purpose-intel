@@ -26,13 +26,13 @@ export function PricingCard({ tier }: { tier: MembershipTier }) {
       }
 
       notify({
-        title: "Checkout ready",
+        title: "Waitlist mode",
         description: data.message ?? "Stripe can be connected with environment variables.",
         tone: "success",
       });
     } catch (error) {
       notify({
-        title: "Checkout paused",
+        title: "Waitlist unavailable",
         description: error instanceof Error ? error.message : "Try again later.",
         tone: "error",
       });
@@ -65,7 +65,7 @@ export function PricingCard({ tier }: { tier: MembershipTier }) {
         ))}
       </ul>
       <Button className="mt-7 w-full" disabled={loading} onClick={startCheckout} variant={tier.highlighted ? "default" : "outline"}>
-        {loading ? "Preparing..." : tier.cta}
+        {loading ? "Joining..." : tier.cta}
       </Button>
     </article>
   );

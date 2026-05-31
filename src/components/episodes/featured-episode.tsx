@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 export function FeaturedEpisode({ episode, queue }: { episode: Episode; queue: Episode[] }) {
   const guest = getGuest(episode.guestId);
   const { playEpisode } = useAudio();
+  const hasAudio = Boolean(episode.audioUrl);
 
   return (
     <section className="section-shell">
@@ -26,13 +27,20 @@ export function FeaturedEpisode({ episode, queue }: { episode: Episode; queue: E
           <h2 className="mt-5 max-w-xl text-3xl font-semibold leading-tight sm:text-4xl">{episode.title}</h2>
           <p className="mt-4 max-w-xl text-sm leading-6 opacity-78">{episode.description}</p>
           <p className="mt-4 text-sm opacity-70">
-            {guest?.name} / {formatDate(episode.publishedAt)} / {formatDuration(episode.duration)}
+            {guest?.name} / {episode.publishedAt === null ? "Launching soon" : formatDate(episode.publishedAt)} /{" "}
+            {episode.duration === null ? "TBD" : formatDuration(episode.duration)}
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Button onClick={() => playEpisode(episode, queue)} variant="secondary">
-              <Play className="size-4" />
-              Play featured
-            </Button>
+            {hasAudio ? (
+              <Button onClick={() => playEpisode(episode, queue)} variant="secondary">
+                <Play className="size-4" />
+                Play featured
+              </Button>
+            ) : (
+              <Button disabled variant="secondary">
+                Launching soon
+              </Button>
+            )}
             <Link
               className={cn(
                 buttonVariants({ variant: "outline" }),
@@ -40,7 +48,7 @@ export function FeaturedEpisode({ episode, queue }: { episode: Episode; queue: E
               )}
               href={`/episodes/${episode.slug}`}
             >
-              Read transcript
+              View episode
             </Link>
           </div>
         </div>

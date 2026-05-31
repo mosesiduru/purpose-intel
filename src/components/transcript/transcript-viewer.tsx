@@ -82,7 +82,7 @@ export function TranscriptViewer({ episode, queue }: { episode: Episode; queue: 
 
       {entries.length === 0 ? (
         <div className="mt-6 rounded-lg border border-dashed border-border p-8 text-center text-sm text-muted-foreground">
-          No transcript paragraphs match that search.
+          {episode.transcript.length === 0 ? "Transcript coming soon." : "No transcript paragraphs match that search."}
         </div>
       ) : null}
     </section>

@@ -42,18 +42,18 @@ Episode preview URLs follow `/episodes/[slug]`.
 
 - Full responsive podcast site with home, library, episode detail, about, guests, topics/playlists, newsletter, membership, and contact pages.
 - Official Purpose Intel brand assets, favicon, wordmarks, podcast cover, and web color tokens.
-- Global audio player with queue, seek, skip, speed, volume, mini/expanded modes, and localStorage progress.
+- Global audio player with queue, seek, skip, speed, volume, mini/expanded modes, and localStorage progress when published audio exists.
 - Search and filters by title, guest, tags, transcript, topic, guest, season, duration, date, and popularity.
 - Transcript viewer with clickable timestamps, active highlighting, transcript search, and copy quote.
 - Saved episodes and Listen Later via localStorage.
 - Mock newsletter, contact, and checkout API routes.
-- RSS feed, sitemap, robots, dynamic metadata, Open Graph metadata, and podcast structured data.
+- RSS feed, sitemap, robots, dynamic metadata, Open Graph metadata, and podcast structured data. RSS only includes published episodes with real audio URLs.
 
 ## Environment
 
 Copy `.env.example` to `.env.local` when connecting production services.
 
-Checkout is intentionally mocked until Stripe keys and price IDs are provided.
+Newsletter and membership are intentionally in waitlist/mock mode for launch. Checkout is not publicly enabled yet.
 
 ## Deploying To Vercel
 

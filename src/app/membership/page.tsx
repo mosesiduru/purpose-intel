@@ -5,21 +5,21 @@ import { membershipTiers } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Membership",
-  description: "Explore Purpose Intel free and premium membership tiers.",
+  description: "Join the Purpose Intel membership waitlist.",
 };
 
 const faqs = [
   {
     question: "Is checkout live?",
-    answer: "This build includes an environment-ready checkout stub. Add Stripe keys later to connect real billing.",
+    answer: "No. Membership is in waitlist mode and Stripe checkout is not publicly enabled yet.",
   },
   {
-    question: "What do premium notes include?",
-    answer: "Each note turns the episode into prompts, checklists, and a short field experiment.",
+    question: "What will membership include?",
+    answer: "Future member resources may include deeper reflections, practical frameworks, and early access to Purpose Intel material.",
   },
   {
-    question: "Can I keep listening for free?",
-    answer: "Yes. Public episodes, playlists, transcripts, and the RSS feed remain available.",
+    question: "How do I join now?",
+    answer: "Use the waitlist button. Pricing and checkout will be announced later.",
   },
 ];
 
@@ -28,9 +28,9 @@ export default function MembershipPage() {
     <>
       <section className="section-shell pb-8">
         <Badge>Membership</Badge>
-        <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-tight sm:text-6xl">Deeper tools for a more purposeful life.</h1>
+        <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-tight sm:text-6xl">Join the Purpose Intel waitlist.</h1>
         <p className="mt-5 max-w-2xl text-lg leading-8 text-muted-foreground">
-          Start with the public archive or become a premium member for companion notes, worksheets, and member salons.
+          Pricing is coming soon. Join now for updates when Purpose Intel membership resources begin rolling out.
         </p>
       </section>
 

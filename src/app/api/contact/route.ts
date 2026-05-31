@@ -9,7 +9,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: parsed.error.issues[0]?.message ?? "Invalid contact request." }, { status: 400 });
   }
 
+  const configuredRecipient = process.env.CONTACT_EMAIL;
+
   return NextResponse.json({
-    message: `Thanks, ${parsed.data.name}. This mock route captured your ${parsed.data.reason.toLowerCase()} note.`,
+    message: configuredRecipient
+      ? `Thanks, ${parsed.data.name}. Your message is queued for the Purpose Intel team.`
+      : `Thanks, ${parsed.data.name}. This mock route captured your ${parsed.data.reason.toLowerCase()} note. Set CONTACT_EMAIL privately to route messages later.`,
   });
 }

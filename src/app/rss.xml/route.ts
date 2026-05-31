@@ -1,4 +1,4 @@
-import { episodes, getGuest, siteConfig } from "@/content/site";
+import { getGuest, getPublishedAudioEpisodes, siteConfig } from "@/content/site";
 import { absoluteUrl } from "@/lib/urls";
 
 function escapeXml(value: string) {
@@ -11,10 +11,16 @@ function escapeXml(value: string) {
 }
 
 export function GET() {
-  const items = episodes
+  const items = getPublishedAudioEpisodes()
     .map((episode) => {
       const guest = getGuest(episode.guestId);
       const url = absoluteUrl(`/episodes/${episode.slug}`);
+      const audioUrl = episode.audioUrl;
+
+      if (!audioUrl || !episode.publishedAt || episode.duration === null) {
+        return "";
+      }
+
       return `
         <item>
           <title>${escapeXml(episode.title)}</title>
@@ -24,7 +30,7 @@ export function GET() {
           <pubDate>${new Date(episode.publishedAt).toUTCString()}</pubDate>
           <itunes:author>${escapeXml(guest?.name ?? siteConfig.name)}</itunes:author>
           <itunes:duration>${episode.duration}</itunes:duration>
-          <enclosure url="${escapeXml(episode.audioUrl)}" length="0" type="audio/mpeg" />
+          <enclosure url="${escapeXml(audioUrl)}" length="0" type="audio/mpeg" />
         </item>`;
     })
     .join("");
