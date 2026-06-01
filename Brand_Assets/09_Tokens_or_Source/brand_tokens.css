@@ -1,0 +1,19 @@
+:root {
+  --pi-purpose-black: #0A0A0A;
+  --pi-obsidian: #121212;
+  --pi-soft-black: #1A1A1A;
+  --pi-graphite: #2A2A2A;
+  --pi-quiet-graphite: #56524F;
+  --pi-intel-orange: #F16E4A;
+  --pi-ember: #FF8A63;
+  --pi-apricot: #FDB894;
+  --pi-parchment: #F7F1EA;
+  --pi-bone: #FFF7F1;
+  --pi-white: #FFFFFF;
+  --pi-font-display: Sora, Inter, system-ui, sans-serif;
+  --pi-font-body: Inter, system-ui, sans-serif;
+  --pi-font-accent: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --pi-card-radius: 24px;
+  --pi-button-radius: 999px;
+  --pi-shadow-premium: 0 28px 52px rgba(0,0,0,0.28);
+}

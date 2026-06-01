@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "name": "Purpose Intel",
+    "byline": "Purpose Intel by Moses Iduru",
+    "positioning": "Intelligence for a purposeful life",
+    "tone": "Bold, modern, premium, faith-rooted, intentional, sharp, practical."
+  },
+  "colors": {
+    "primary": {
+      "purposeBlack": "#0A0A0A",
+      "intelOrange": "#F16E4A",
+      "pureWhite": "#FFFFFF"
+    },
+    "support": {
+      "obsidian": "#121212",
+      "softBlack": "#1A1A1A",
+      "graphite": "#2A2A2A",
+      "quietGraphite": "#56524F",
+      "ember": "#FF8A63",
+      "apricot": "#FDB894",
+      "parchment": "#F7F1EA",
+      "bone": "#FFF7F1"
+    }
+  },
+  "typography": {
+    "display": "Sora, Inter, system-ui, sans-serif",
+    "body": "Inter, system-ui, sans-serif",
+    "accent": "IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
+  },
+  "radius": {
+    "card": "24px",
+    "button": "999px",
+    "media": "32px"
+  },
+  "shadows": {
+    "premium": "0 28px 52px rgba(0,0,0,0.28)",
+    "soft": "0 18px 42px rgba(10,10,10,0.14)"
+  }
+}

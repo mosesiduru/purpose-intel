@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="Purpose Intel audiogram post template">
+  <title>Purpose Intel audiogram post template</title>
+  <defs>
+    <linearGradient id="bgDeep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="0.58" stop-color="#121212"/>
+      <stop offset="1" stop-color="#2A2A2A"/>
+    </linearGradient>
+    <linearGradient id="emberGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F16E4A"/>
+      <stop offset="1" stop-color="#FDB894"/>
+    </linearGradient>
+    <radialGradient id="orangeAura" cx="0.72" cy="0.22" r="0.75">
+      <stop offset="0" stop-color="#FF8A63" stop-opacity="0.46"/>
+      <stop offset="0.42" stop-color="#F16E4A" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="intelGrid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+    .display { font-family: Sora, Inter, Arial, sans-serif; font-weight: 800; letter-spacing: 0; }
+    .body { font-family: Inter, Arial, sans-serif; font-weight: 500; letter-spacing: 0; }
+    .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; letter-spacing: 0.08em; }
+    .small { font-size: 24px; fill: #F7F1EA; opacity: 0.76; }
+    .label { font-size: 22px; fill: #F16E4A; }
+    .shadow { filter: drop-shadow(0 28px 52px rgba(0,0,0,0.28)); }
+  </style>
+    
+  </defs>
+  
+    <rect width="1080" height="1080" fill="url(#bgDeep)"/>
+    <rect width="1080" height="1080" fill="url(#intelGrid)"/>
+    <circle cx="885.5999999999999" cy="172.8" r="388.8" fill="url(#orangeAura)"/>
+    <path d="M86.4 885.5999999999999 C 334.8 723.6, 486 1004.4000000000001, 766.8 777.6" fill="none" stroke="#F16E4A" stroke-width="6.48" stroke-opacity="0.3"/>
+  
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NzggMTI3IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlB1cnBvc2UgSW50ZWwgbG9nbyI+CiAgPHRpdGxlPlB1cnBvc2UgSW50ZWwgbG9nbzwvdGl0bGU+CiAgPHBhdGggZD0iTSAzMDYgNDIgTCAyOTEgNDQgTCAyODMgNTEgTCAyODAgNjkgTCAyNzcgNzIgTCAyNzIgNzIgTCAyNzIgOTEgTCAyODUgOTAgTCAyOTQgODQgTCAyOTggNzcgTCAzMDAgNjQgTCAzMDIgNjIgTCAzMDcgNjEgWiBNIDc3IDQyIEwgNzYgNzAgTCA4MCA4MyBMIDg2IDg5IEwgOTMgOTIgTCAxMDMgOTIgTCAxMTEgODggTCAxMTYgODMgTCAxMTkgNzYgTCAxMjAgNDMgTCAxMDIgNDIgTCAxMDIgNzEgTCAxMDAgNzQgTCA5NiA3NCBMIDk0IDcwIEwgOTQgNDIgWiBNIDMyOCA0MSBMIDMyMCA0NSBMIDMxMyA1MyBMIDMxMCA2MSBMIDMxMCA3MSBMIDMxMyA3OSBMIDMyMiA4OCBMIDMzMCA5MSBMIDM0MSA5MSBMIDM1MCA4NyBMIDM1MSA4NSBMIDM0MiA3NCBMIDMzOCA3NiBMIDMzMyA3NiBMIDMzMCA3MyBMIDMyOCA2OCBMIDMyOSA1OSBMIDMzNCA1NCBMIDMzOCA1NCBMIDM0MiA1OCBMIDM0MSA2MCBMIDMzMyA2MSBMIDMzMyA2OSBMIDM2MCA2OSBMIDM2MCA1OSBMIDM1NSA0OSBMIDM0OSA0NCBMIDMzOCA0MCBaIE0gMjQxIDQwIEwgMjI5IDQ0IEwgMjIxIDUyIEwgMjE4IDU5IEwgMjE4IDcyIEwgMjIzIDgyIEwgMjMwIDg4IEwgMjM4IDkxIEwgMjQ4IDkxIEwgMjU5IDg2IEwgMjY1IDc5IEwgMjY4IDcyIEwgMjY4IDU5IEwgMjY0IDUxIEwgMjU3IDQ0IEwgMjUwIDQxIFogTSAyNDEgNTggTCAyNDcgNTkgTCAyNTAgNjMgTCAyNTAgNjkgTCAyNDYgNzMgTCAyNDAgNzMgTCAyMzYgNjkgTCAyMzYgNjMgWiBNIDE5OSA0MyBMIDE4OSA0MCBMIDE4MCA0MSBMIDE3MyA0NCBMIDE2NSA1MiBMIDE2MiA2MCBMIDE2MiAxMDggTCAxODAgMTA4IEwgMTgwIDYzIEwgMTgzIDU5IEwgMTg5IDU4IEwgMTk0IDYzIEwgMTk0IDY4IEwgMTkwIDczIEwgMTg1IDczIEwgMTgzIDcxIEwgMTgzIDkxIEwgMTk2IDkwIEwgMjA0IDg1IEwgMjA5IDc5IEwgMjEyIDcyIEwgMjEyIDYwIEwgMjA4IDUxIFogTSAxNTcgNDEgTCAxNDkgNDAgTCAxNDIgNDIgTCAxMzQgNDkgTCAxMzAgNjIgTCAxMzAgOTAgTCAxNDggOTAgTCAxNDggNjYgTCAxNDkgNjIgTCAxNTIgNTkgTCAxNTcgNjAgWiBNIDU1IDQzIEwgNDUgNDAgTCAzNiA0MSBMIDI5IDQ0IEwgMjEgNTIgTCAxOCA2MCBMIDE4IDEwOCBMIDM2IDEwOCBMIDM2IDYzIEwgMzkgNTkgTCA0NSA1OCBMIDUwIDYzIEwgNTAgNjggTCA0NiA3MyBMIDQxIDczIEwgMzkgNzEgTCAzOSA5MSBMIDUyIDkwIEwgNjAgODUgTCA2NSA3OSBMIDY4IDcyIEwgNjggNjAgTCA2NCA1MSBaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPHBhdGggZD0iTSAzNjggNDEgTCAzNjggOTAgTCAzODYgOTAgTCAzODYgNDEgWiBNIDUwMCA0MSBMIDQ5MyA0NCBMIDQ4NSA1MiBMIDQ4MiA2MCBMIDQ4MiA3MiBMIDQ4NCA3OCBMIDQ5MiA4NyBMIDUwMSA5MSBMIDUxMyA5MSBMIDUyMiA4NyBMIDUyMyA4NSBMIDUxNCA3NCBMIDUxMCA3NiBMIDUwNSA3NiBMIDUwMiA3MyBMIDUwMCA2OCBMIDUwMSA1OSBMIDUwNyA1NCBMIDUxMyA1NyBMIDUxMiA2MCBMIDUwNSA2MCBMIDUwNSA2OSBMIDUzMiA2OSBMIDUzMiA1OSBMIDUyNyA0OSBMIDUyMCA0MyBMIDUxMCA0MCBaIE0gNDA2IDQ0IEwgNDAxIDQ5IEwgMzk3IDU5IEwgMzk3IDkwIEwgNDE1IDkwIEwgNDE1IDYxIEwgNDE4IDU4IEwgNDIyIDYwIEwgNDIyIDkwIEwgNDQwIDkwIEwgNDQwIDU2IEwgNDM3IDQ5IEwgNDI5IDQyIEwgNDIxIDQwIEwgNDEyIDQxIFogTSA1NDAgMjMgTCA1NDAgOTAgTCA1NTggOTAgTCA1NTggMjMgWiBNIDQ0OSAyMyBMIDQ0OSA2OSBMIDQ1MSA3NiBMIDQ1OSA4NiBMIDQ2OCA5MCBMIDQ3NiA5MSBMIDQ3NiA3MiBMIDQ3MSA3MSBMIDQ2NyA2NSBMIDQ2OSA2MSBMIDQ3NSA2MSBMIDQ3NiA1OSBMIDQ3NSA0MiBMIDQ2NyA0MSBMIDQ2NyAyMyBaIE0gMzczIDIwIEwgMzY4IDI2IEwgMzY5IDMzIEwgMzc0IDM3IEwgMzgzIDM2IEwgMzg2IDMyIEwgMzg1IDIzIEwgMzc5IDE5IFoiIGZpbGw9IiNGMTZFNEEiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgo8L3N2Zz4=" x="64" y="64" width="330" height="82" preserveAspectRatio="xMidYMid meet"/>
+    <text x="64" y="270" class="mono" font-size="24" fill="#F16E4A">AUDIO CLIP</text>
+    <text x="64" y="368" class="display" font-size="70" fill="#FFFFFF">Alignment</text>
+    <text x="64" y="448" class="display" font-size="70" fill="#FFFFFF">Before Results</text>
+    <rect x="64" y="560" width="952" height="260" rx="34" fill="rgba(255,255,255,0.08)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <rect x="110" y="680" width="7" height="18" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="126" y="661.5" width="7" height="55" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="142" y="643" width="7" height="92" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="158" y="624.5" width="7" height="129" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="174" y="670" width="7" height="38" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="190" y="651.5" width="7" height="75" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="206" y="633" width="7" height="112" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="222" y="678.5" width="7" height="21" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="238" y="660" width="7" height="58" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="254" y="641.5" width="7" height="95" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="270" y="623" width="7" height="132" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="286" y="668.5" width="7" height="41" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="302" y="650" width="7" height="78" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="318" y="631.5" width="7" height="115" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="334" y="677" width="7" height="24" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="350" y="658.5" width="7" height="61" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="366" y="640" width="7" height="98" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="382" y="621.5" width="7" height="135" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="398" y="667" width="7" height="44" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="414" y="648.5" width="7" height="81" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="430" y="630" width="7" height="118" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="446" y="675.5" width="7" height="27" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="462" y="657" width="7" height="64" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="478" y="638.5" width="7" height="101" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="494" y="620" width="7" height="138" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="510" y="665.5" width="7" height="47" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="526" y="647" width="7" height="84" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="542" y="628.5" width="7" height="121" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="558" y="674" width="7" height="30" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="574" y="655.5" width="7" height="67" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="590" y="637" width="7" height="104" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="606" y="618.5" width="7" height="141" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="622" y="664" width="7" height="50" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="638" y="645.5" width="7" height="87" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="654" y="627" width="7" height="124" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="670" y="672.5" width="7" height="33" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="686" y="654" width="7" height="70" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="702" y="635.5" width="7" height="107" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="718" y="617" width="7" height="144" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="734" y="662.5" width="7" height="53" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="750" y="644" width="7" height="90" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="766" y="625.5" width="7" height="127" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="782" y="671" width="7" height="36" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="798" y="652.5" width="7" height="73" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="814" y="634" width="7" height="110" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="830" y="679.5" width="7" height="19" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="846" y="661" width="7" height="56" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="862" y="642.5" width="7" height="93" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="878" y="624" width="7" height="130" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="894" y="669.5" width="7" height="39" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+<rect x="910" y="651" width="7" height="76" rx="3.5" fill="#F16E4A" opacity="0.34"/>
+<rect x="926" y="632.5" width="7" height="113" rx="3.5" fill="#F16E4A" opacity="0.46"/>
+<rect x="942" y="678" width="7" height="22" rx="3.5" fill="#F16E4A" opacity="0.5800000000000001"/>
+<rect x="958" y="659.5" width="7" height="59" rx="3.5" fill="#F16E4A" opacity="0.7"/>
+<rect x="974" y="641" width="7" height="96" rx="3.5" fill="#F16E4A" opacity="0.8200000000000001"/>
+
+    <text x="64" y="922" class="body" font-size="30" fill="#F7F1EA" opacity="0.8">Purpose Intel by Moses Iduru</text>
+</svg>

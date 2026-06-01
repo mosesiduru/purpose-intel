@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="&quot;Clarity is cultivated|in alignment.&quot;">
+  <title>&quot;Clarity is cultivated|in alignment.&quot;</title>
+  <defs>
+    <linearGradient id="bgDeep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="0.58" stop-color="#121212"/>
+      <stop offset="1" stop-color="#2A2A2A"/>
+    </linearGradient>
+    <linearGradient id="emberGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F16E4A"/>
+      <stop offset="1" stop-color="#FDB894"/>
+    </linearGradient>
+    <radialGradient id="orangeAura" cx="0.72" cy="0.22" r="0.75">
+      <stop offset="0" stop-color="#FF8A63" stop-opacity="0.46"/>
+      <stop offset="0.42" stop-color="#F16E4A" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="intelGrid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M72 0H0V72" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+    .display { font-family: Sora, Inter, Arial, sans-serif; font-weight: 800; letter-spacing: 0; }
+    .body { font-family: Inter, Arial, sans-serif; font-weight: 500; letter-spacing: 0; }
+    .mono { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; letter-spacing: 0.08em; }
+    .small { font-size: 24px; fill: #F7F1EA; opacity: 0.76; }
+    .label { font-size: 22px; fill: #F16E4A; }
+    .shadow { filter: drop-shadow(0 28px 52px rgba(0,0,0,0.28)); }
+  </style>
+    
+  </defs>
+  <rect width="1080" height="1080" fill="#FFF7F1"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNzQgOTMiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUHVycG9zZSBJbnRlbCBsb2dvIj4KICA8dGl0bGU+UHVycG9zZSBJbnRlbCBsb2dvPC90aXRsZT4KICA8cGF0aCBkPSJNIDIwOSAzNCBMIDIwNCAzNyBMIDIwMCA0MyBMIDE5OSA1MSBMIDIwMSA1NiBMIDIwNiA2MSBMIDIxMSA2MyBMIDIxOSA2MyBMIDIyNSA2MCBMIDIxOSA1MyBMIDIxMyA1MyBMIDIxMSA1MSBMIDIxMSA0NSBMIDIxNCA0MiBMIDIxNyA0MiBMIDIxOSA0NCBMIDIxNCA0NSBMIDIxMyA1MCBMIDIzMCA1MCBMIDIyOSA0MSBMIDIyNiAzNyBMIDIyMSAzNCBaIE0gMTk3IDMzIEwgMTkyIDMzIEwgMTg0IDM3IEwgMTgyIDQxIEwgMTgxIDUxIEwgMTc5IDUzIEwgMTc2IDUzIEwgMTc2IDY0IEwgMTg1IDYzIEwgMTkwIDU5IEwgMTkzIDQ4IEwgMTk3IDQ2IFogTSAxNTIgMzQgTCAxNDcgMzcgTCAxNDMgNDIgTCAxNDMgNTQgTCAxNTEgNjIgTCAxNjIgNjMgTCAxNzEgNTcgTCAxNzQgNDkgTCAxNzMgNDMgTCAxNjYgMzUgTCAxNjAgMzMgWiBNIDE1MyA0NyBMIDE1NiA0NCBMIDE1OSA0NCBMIDE2MiA0NiBMIDE2MiA1MCBMIDE2MCA1MiBMIDE1NiA1MiBMIDE1MyA0OSBaIE0gMTM0IDM3IEwgMTI5IDM0IEwgMTIyIDMzIEwgMTE0IDM2IEwgMTA5IDQxIEwgMTA3IDUwIEwgMTA3IDc0IEwgMTE5IDc0IEwgMTE5IDQ2IEwgMTIxIDQ0IEwgMTI1IDQ0IEwgMTI4IDQ4IEwgMTI1IDUyIEwgMTIxIDUyIEwgMTIxIDYzIEwgMTMwIDYyIEwgMTM3IDU2IEwgMTM5IDUxIEwgMTM5IDQ1IFogTSAxMDUgMzMgTCA5NiAzNCBMIDkwIDM5IEwgODggNDYgTCA4OCA2MyBMIDEwMCA2MyBMIDEwMCA0NiBMIDEwMiA0NCBMIDEwNSA0NSBaIE0gNTUgMzMgTCA1NSA1NCBMIDU4IDYwIEwgNjUgNjQgTCA3MiA2NCBMIDc5IDU5IEwgODIgNTIgTCA4MiAzNCBMIDcxIDMzIEwgNzEgNTEgTCA2NyA1MyBMIDY2IDMzIFogTSA0NSAzNyBMIDQwIDM0IEwgMzMgMzMgTCAyNSAzNiBMIDIwIDQxIEwgMTggNTAgTCAxOCA3NCBMIDMwIDc0IEwgMzAgNDYgTCAzMiA0NCBMIDM2IDQ0IEwgMzkgNDggTCAzNiA1MiBMIDMyIDUyIEwgMzIgNjMgTCA0MSA2MiBMIDQ4IDU2IEwgNTAgNTEgTCA1MCA0NSBaIiBmaWxsPSIjMEEwQTBBIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPHBhdGggZD0iTSAzMTUgMzQgTCAzMTAgMzcgTCAzMDYgNDMgTCAzMDYgNTQgTCAzMTQgNjIgTCAzMjYgNjMgTCAzMzAgNjEgTCAzMzAgNTkgTCAzMjUgNTMgTCAzMTkgNTMgTCAzMTcgNTEgTCAzMTcgNDUgTCAzMjAgNDIgTCAzMjIgNDIgTCAzMjUgNDQgTCAzMTkgNDYgTCAzMjAgNTAgTCAzMzUgNTAgTCAzMzYgNDMgTCAzMzMgMzggTCAzMjcgMzQgWiBNIDI1OSAzNSBMIDI1MyA0MyBMIDI1MyA2MyBMIDI2NCA2MyBMIDI2NCA0NiBMIDI2NiA0NCBMIDI2OSA0NiBMIDI3MCA2MyBMIDI3OSA2MyBMIDI4MCA0NSBMIDI3OCAzOSBMIDI3NCAzNSBMIDI2OCAzMyBaIE0gMjM2IDMzIEwgMjM1IDYzIEwgMjQ2IDYzIEwgMjQ2IDMzIFogTSAzNDIgMjIgTCAzNDEgNjMgTCAzNTIgNjMgTCAzNTIgMjIgWiBNIDI4NiAyMiBMIDI4NiA1MyBMIDI5MiA2MSBMIDI5NiA2MyBMIDMwMiA2MyBMIDMwMiA1MiBMIDI5OSA1MSBMIDI5NiA0NyBMIDI5OCA0NCBMIDMwMSA0NCBMIDMwMSAzMyBMIDI5NiAzMiBMIDI5NSAyMiBaIE0gMjQwIDE5IEwgMjM2IDIyIEwgMjM1IDI2IEwgMjM3IDI5IEwgMjQzIDMwIEwgMjQ2IDI3IEwgMjQ2IDIzIEwgMjQ0IDIwIFoiIGZpbGw9IiNGMTZFNEEiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgo8L3N2Zz4=" x="64" y="64" width="330" height="82" preserveAspectRatio="xMidYMid meet"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyODIgMjgyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlB1cnBvc2UgSW50ZWwgaWNvbiI+CiAgPHRpdGxlPlB1cnBvc2UgSW50ZWwgaWNvbjwvdGl0bGU+CiAgPHBhdGggZD0iTSA1MSA0NSBMIDQwIDU4IEwgMzQgNzEgTCAzMiA4MSBMIDMyIDIwMCBMIDM2IDIxNSBMIDQ1IDIzMCBMIDU4IDI0MSBMIDY4IDI0NiBMIDgwIDI0OSBMIDIwMSAyNDkgTCAyMTggMjQ0IEwgMjI5IDIzNyBMIDI0MyAyMjAgTCAyNDkgMjAyIEwgMjQ5IDc5IEwgMjQ1IDY1IEwgMjM3IDUyIEwgMjIwIDM4IEwgMjAxIDMyIEwgODAgMzIgTCA2OCAzNSBaIE0gMTcxIDE3NiBMIDE3OSAxNzYgTCAxODMgMTc4IEwgMTg4IDE4MyBMIDE5MCAxODggTCAxOTAgMTk0IEwgMTg3IDIwMCBMIDE3NyAyMDYgTCAxNzMgMjA2IEwgMTY1IDIwMiBMIDE2MCAxOTQgTCAxNjIgMTgzIFogTSAxNjYgODIgTCAxODIgOTcgTCAxODggMTA5IEwgMTkwIDEzMSBMIDE4MyAxNTAgTCAxNjkgMTY1IEwgMTU4IDE3MSBMIDE1MSAxNzMgTCAxMzMgMTczIEwgMTMyIDEzNSBMIDEzNCAxMzQgTCAxNDAgMTM3IEwgMTQ1IDEzNiBMIDE1MCAxMzMgTCAxNTMgMTI4IEwgMTUzIDEyMCBMIDE0OSAxMTQgTCAxNDIgMTExIEwgMTMzIDExMyBMIDEyOCAxMjIgTCAxMjggMjA1IEwgOTMgMjA2IEwgOTIgMTE3IEwgOTcgMTAxIEwgMTA1IDkwIEwgMTEyIDg0IEwgMTI3IDc3IEwgMTUwIDc2IFoiIGZpbGw9IiMwQTBBMEEiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgo8cGF0aCBkPSJNIDE2NyA4NCBMIDE0NyA3NyBMIDEyOSA3OCBMIDExMCA4NyBMIDk5IDEwMCBMIDkzIDEyMCBMIDkzIDIwNSBMIDEyNiAyMDUgTCAxMjYgMTI1IEwgMTI5IDExNiBMIDEzNCAxMTEgTCAxNDQgMTEwIEwgMTQ4IDExMiBMIDE1MyAxMTcgTCAxNTUgMTI1IEwgMTUzIDEzMSBMIDE0NCAxMzggTCAxMzggMTM4IEwgMTMzIDEzNSBMIDEzMyAxNzIgTCAxNDkgMTcyIEwgMTU3IDE3MCBMIDE3MSAxNjIgTCAxODEgMTUxIEwgMTg4IDEzNCBMIDE4OCAxMTUgTCAxODUgMTA1IEwgMTc5IDk1IFoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPgo8cGF0aCBkPSJNIDE3MCAxNzggTCAxNjIgMTg2IEwgMTYyIDE5NSBMIDE2NyAyMDIgTCAxNzEgMjA0IEwgMTc5IDIwNCBMIDE4OCAxOTYgTCAxODggMTg2IEwgMTgwIDE3OCBaIiBmaWxsPSIjRjE2RTRBIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz4KPC9zdmc+" x="926" y="58" width="90" height="90" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="64" y="259.2" width="952" height="583.2" rx="42" fill="#FFFFFF" stroke="#0A0A0A" stroke-opacity="0.1"/>
+    <text x="112" y="341.2" class="mono" font-size="24" fill="#F16E4A">QUOTE</text>
+    <text x="112" y="439.2" class="display" font-size="66" fill="#0A0A0A">&quot;Clarity is cultivated</text>
+<text x="112" y="511.2" class="display" font-size="66" fill="#0A0A0A">in alignment.&quot;</text>
+    <text x="112" y="625.2" class="body" font-size="30" fill="#2A2A2A" opacity="0.82">Purpose Intel / Intelligence for a purposeful life.</text>
+    <rect x="112" y="882" width="210" height="8" rx="4" fill="#F16E4A"/>
+    <text x="112" y="960" class="mono" font-size="20" fill="#2A2A2A" opacity="0.8">FAITH / CLARITY / IMPACT</text>
+</svg>
